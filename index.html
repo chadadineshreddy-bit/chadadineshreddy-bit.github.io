@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dinesh Reddy Chada | Data Analyst Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Dinesh Reddy Chada, a Computer Science and Data Science graduate showcasing data analytics, Python, SQL, Power BI, machine learning and real-world projects."
+    />
+    <meta name="author" content="Dinesh Reddy Chada" />
+    <meta name="theme-color" content="#FFFFFF" />
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:title" content="Dinesh Reddy Chada | Data Analyst Portfolio" />
+    <meta
+      property="og:description"
+      content="Portfolio of Dinesh Reddy Chada, a Computer Science and Data Science graduate showcasing data analytics, Python, SQL, Power BI, machine learning and real-world projects."
+    />
+
+    <!-- Twitter / X Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dinesh Reddy Chada | Data Analyst Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Portfolio of Dinesh Reddy Chada, a Computer Science and Data Science graduate showcasing data analytics, Python, SQL, Power BI, machine learning and real-world projects."
+    />
+
+    <!-- Custom DR Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Prevent flash of wrong theme on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+            var meta = document.querySelector('meta[name="theme-color"]');
+            if (meta) meta.setAttribute('content', '#020024');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- GitHub Pages / static host SPA route restoration -->
+    <script>
+      (function () {
+        var redirect = sessionStorage.getItem('spa_redirect');
+        if (redirect) {
+          sessionStorage.removeItem('spa_redirect');
+          window.history.replaceState(null, '', redirect);
+        }
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-white text-[#0F172A] antialiased transition-colors duration-300 selection:bg-[#2563EB]/15 selection:text-[#0F172A] dark:bg-[#020024] dark:text-[#F8FAFC] dark:selection:bg-[#FDBF05]/25 dark:selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
