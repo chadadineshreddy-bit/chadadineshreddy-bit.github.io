@@ -198,9 +198,8 @@ export const profile = {
   },
 
   resume: {
-    // Upload your actual resume PDF to: public/resume/Dinesh_Reddy_Chada_Resume.pdf
-    // Set `available: true` once uploaded (or click Resume to auto-verify)
-    available: false,
+    // Verified resume PDF placed at: public/resume/Dinesh_Reddy_Chada_Resume.pdf
+    available: true,
     url: '/resume/Dinesh_Reddy_Chada_Resume.pdf',
     fileName: 'Dinesh_Reddy_Chada_Resume.pdf',
     missingNotice:
