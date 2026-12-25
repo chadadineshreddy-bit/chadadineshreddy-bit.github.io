@@ -80,7 +80,7 @@ export function HeroProfileShowcase() {
         '--spot-opacity': '0',
       }}
       role="img"
-      aria-label="Interactive 3D DRC avatar stage with ML & Data Science and Power BI, Python, SQL badges"
+      aria-label="Interactive 3D portrait stage of Dinesh Reddy Chada with ML & Data Science and Power BI, Python, SQL badges"
     >
       {/* Pulsing Multi-Layer Depth Halo */}
       <div
@@ -195,15 +195,28 @@ export function HeroProfileShowcase() {
 
         {/* Circular Avatar Emblem (z-10, translateZ(12px)) */}
         <div
-          className="relative z-10 h-full w-full overflow-hidden rounded-full border-[5px] border-white bg-gradient-to-br from-[#2563EB] via-[#1D4ED8] to-[#1E40AF] shadow-[0_24px_54px_-14px_rgba(37,99,235,0.5),0_0_0_1px_rgba(37,99,235,0.18)] transition-colors duration-300 dark:border-white dark:from-[#FFD13B] dark:via-[#FDBF05] dark:to-[#E0A400] dark:shadow-[0_24px_54px_-14px_rgba(253,191,5,0.42),0_0_0_1px_rgba(253,191,5,0.3)]"
+          className="relative z-10 h-full w-full overflow-hidden rounded-full border-[4px] border-white bg-[#020024] shadow-[0_24px_56px_-12px_rgba(37,99,235,0.45),0_0_0_1px_rgba(37,99,235,0.2)] transition-colors duration-300 dark:border-[#FDBF05]/85 dark:bg-[#020024] dark:shadow-[0_24px_60px_-10px_rgba(253,191,5,0.38),0_0_32px_rgba(56,189,248,0.18)]"
           style={{ transform: 'translateZ(12px)' }}
         >
           {hasAvatar ? (
-            <img
-              src={profile.hero.avatar.url}
-              alt={profile.hero.avatar.alt || profile.personal.fullName}
-              className="h-full w-full object-cover"
-            />
+            <>
+              <img
+                src={profile.hero.avatar.url}
+                alt={profile.hero.avatar.alt || profile.personal.fullName}
+                loading="eager"
+                decoding="async"
+                className="h-full w-full scale-[1.04] object-cover object-[50%_18%]"
+              />
+              {/* Subtle studio rim light & glass depth vignette */}
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 rounded-full ring-1 ring-inset ring-white/25 dark:ring-[#FDBF05]/30"
+                style={{
+                  background:
+                    'radial-gradient(circle at 28% 18%, rgba(255,255,255,0.14), transparent 50%), radial-gradient(circle at 50% 54%, transparent 62%, rgba(2,0,25,0.44) 100%)',
+                }}
+              />
+            </>
           ) : (
             <svg
               viewBox="0 0 320 320"

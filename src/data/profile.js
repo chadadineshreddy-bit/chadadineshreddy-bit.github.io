@@ -56,9 +56,8 @@ export const profile = {
       label: 'Download Resume',
     },
     avatar: {
-      // Optional: place your photo at public/images/profile.jpg and set url: '/images/profile.jpg'
-      url: '',
-      alt: 'Dinesh Reddy Chada',
+      url: '/images/profile-avatar.jpg',
+      alt: 'Portrait of Dinesh Reddy Chada',
     },
     featuredSkills: [
       { name: 'Python', iconKey: 'python' },
